@@ -5,3 +5,71 @@ body {
     font-weight: 300;
     font-style: normal;
   }
+
+.full-page {
+  display: flex;
+  align-items: flex-start;
+  gap: 32px;
+  padding: 24px;
+}
+
+.product-selected {
+  flex: 0 0 240px;
+  border-right: 1px solid #e5e7eb;
+  padding-right: 24px;
+}
+
+.product-selected h2 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.selected-product-input {
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+.selected-product-input input {
+  margin-right: 8px;
+}
+
+.page-section {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 24px;
+}
+
+.page-image {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.div-image-product {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.product-image {
+  max-width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+@media (max-width: 900px) {
+  .full-page {
+    flex-direction: column;
+  }
+
+  .product-selected {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid #e5e7eb;
+    padding-right: 0;
+    padding-bottom: 16px;
+  }
+}
